@@ -686,8 +686,8 @@ function renderPanelHtml() {
           <div class="logoBox">${renderLogo(74, 22)}</div>
           <div>
             <h1 class="title">AimTrickHead VIP</h1>
-            <div class="sub">Key active mới mở full panel</div>
-            <div class="credit">CRE HUY FANTA</div>
+            <div class="sub">Key Acticve By Huy FanTa</div>
+            <div class="credit">CRE  HUY FANTA</div>
           </div>
         </div>
       </div>
@@ -697,10 +697,10 @@ function renderPanelHtml() {
           <div class="loginIntro">
             <h2 class="loginTitle">Đăng nhập Key</h2>
             <p class="loginHint">
-              Nhập key đã được cấp để mở toàn bộ chức năng. Giao diện giữ tone cũ, nâng lại cho sang và mượt hơn.
+              Nhập key đã được cấp để mở panel App Hỗ Trợ Kéo Tâm Trên Android Và iOS.
             </p>
           </div>
-          <input id="keyInput" class="input" placeholder="Nhập key của bạn">
+          <input id="keyInput" class="input" placeholder="Nhập Key Vào Đây">
           <button class="btn" onclick="dangNhap()">Đăng nhập</button>
           <div class="grid2" style="margin-top:10px">
             <a class="socialBtn" href="${ZALO_URL}" target="_blank" rel="noopener noreferrer">${iconZalo()} <span>Zalo</span></a>
@@ -729,7 +729,7 @@ function renderPanelHtml() {
           </div>
 
           <div id="tab1" class="tabPane active">
-            <div class="tile"><div class="row"><div><p class="name">AimTrickHead</p><p class="desc">Tác dụng phản ngồi ngay sau khi bật</p></div><label class="switch"><input type="checkbox" id="f2" onchange="toggleFx(this,'AimTrickHead')"><span class="slider"></span></label></div></div>
+            <div class="tile"><div class="row"><div><p class="name">AimTrickHead</p><p class="desc">Bật Chức Năng Sau Đó Mở Mục TOOL Để Vào Game</p></div><label class="switch"><input type="checkbox" id="f2" onchange="toggleFx(this,'AimTrickHead')"><span class="slider"></span></label></div></div>
             <div class="tile"><div class="row"><div><p class="name">Bám Đầu</p><p class="desc">Tác dụng phản ngồi ngay sau khi bật</p></div><label class="switch"><input type="checkbox" id="f3" onchange="toggleFx(this,'Bám Đầu')"><span class="slider"></span></label></div></div>
             <div class="tile"><div class="row"><div><p class="name">Nhẹ Tâm</p><p class="desc">Tác dụng phản ngồi ngay sau khi bật</p></div><label class="switch"><input type="checkbox" id="f4" onchange="toggleFx(this,'Nhẹ Tâm')"><span class="slider"></span></label></div></div>
           </div>
@@ -757,7 +757,7 @@ function renderPanelHtml() {
               <a class="socialBtn" href="${ZALO_URL}" target="_blank" rel="noopener noreferrer">${iconZalo()} <span>Liên hệ Zalo</span></a>
               <a class="socialBtn" href="${FACEBOOK_URL}" target="_blank" rel="noopener noreferrer">${iconFacebook()} <span>Facebook</span></a>
             </div>
-            <div class="footer">Mua key hoặc hỗ trợ trực tiếp qua các nút trên.</div>
+            <div class="footer">Mua Key Vĩnh Viễn Hoặc Hỗ Trợ Liên Hệ.</div>
           </div>
 
           <div id="tab5" class="tabPane">
@@ -779,7 +779,7 @@ function renderPanelHtml() {
             </div>
             <div class="footer">
               Kênh tiktok share key trải nghiệm, anh em theo dõi kênh để lấy key sớm nhé.<br>
-              Key trải nghiệm tác dụng sẽ ít hơn 1 xíu, anh em muốn mua key vĩnh viễn cứ liên hệ admin.
+              Anh em muốn mua key vĩnh viễn cứ liên hệ admin.
             </div>
           </div>
 
@@ -880,7 +880,7 @@ function renderPanelHtml() {
     function startFxFeed() {
       clearInterval(fxTimer);
       const lines = [
-        ["⚡ Secure sync loading...", "↳ state cache verified", "↳ visual preset locked"],
+        ["⚡ Đang Hoạt Động...", "↳ state cache verified", "↳ visual preset locked"],
         ["⚡ Rebinding panel states...", "↳ motion profile attached", "↳ touch response stabilized"],
         ["⚡ Mobile profile online...", "↳ latency route checked", "↳ ui stream healthy"],
         ["⚡ Optimize stream ready...", "↳ tabs warmed up", "↳ module standby ready"],
@@ -1089,7 +1089,7 @@ function renderAdminHtml() {
           <div class="logoBox">${renderLogo(74,22)}</div>
           <div>
             <h1 class="title">Admin Tạo Key</h1>
-            <div class="sub">Giữ logic cũ, nâng form nhìn gọn và sang hơn</div>
+            <div class="sub">NguyenTanHUYADMIN</div>
             <div class="credit">CRE HUY FANTA</div>
           </div>
         </div>
@@ -1366,6 +1366,6 @@ app.post("/api/delete", async (req, res) => {
 initStore().finally(() => {
   app.listen(PORT, () => {
     console.log("Server chạy tại port " + PORT);
-    console.log("ATH UI UPGRADE READY");
+    console.log("HUY NE");
   });
 });
