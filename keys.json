@@ -1,1 +1,8 @@
-{}
+{
+  "HFT-OAK8QSUP": {
+    "uses": 500,
+    "days": 1,
+    "createdAt": 1742864400000,
+    "type": "manual"
+  }
+}
