@@ -5,5 +5,45 @@
     "devices": [],
     "createdAt": 1774425706000,
     "expireAt": 1774512106000
+  },
+
+  "HFT-SD8FDSBF9J": {
+    "usesLeft": 999999999,
+    "totalDevices": 2,
+    "devices": [],
+    "createdAt": 1700000000000,
+    "expireAt": 9999999999999
+  },
+
+  "HFT-VIP2DEV-01": {
+    "usesLeft": 999999999,
+    "totalDevices": 2,
+    "devices": [],
+    "createdAt": 1700000000000,
+    "expireAt": 9999999999999
+  },
+
+  "HFT-VIP2DEV-02": {
+    "usesLeft": 999999999,
+    "totalDevices": 2,
+    "devices": [],
+    "createdAt": 1700000000000,
+    "expireAt": 9999999999999
+  },
+
+  "HFT-MONTH2DEV-01": {
+    "usesLeft": 999999999,
+    "totalDevices": 2,
+    "devices": [],
+    "createdAt": 1700000000000,
+    "expireAt": 1702592000000
+  },
+
+  "HFT-MONTH2DEV-02": {
+    "usesLeft": 999999999,
+    "totalDevices": 2,
+    "devices": [],
+    "createdAt": 1700000000000,
+    "expireAt": 1702592000000
   }
 }
