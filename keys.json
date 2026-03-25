@@ -1,8 +1,9 @@
 {
   "HFT-OAK8QSUP": {
-    "uses": 500,
-    "days": 1,
-    "createdAt": 1742864400000,
-    "type": "manual"
+    "usesLeft": 500,
+    "totalDevices": 500,
+    "devices": [],
+    "createdAt": 1774425706000,
+    "expireAt": 1774512106000
   }
 }
