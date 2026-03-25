@@ -1,1 +1,12 @@
-{}
+{
+  "KEY_CU": {
+    "uses": 50,
+    "days": 30,
+    "createdAt": 1735680000000
+  },
+  "HFT_TEST_999": {
+    "uses": 50,
+    "days": 30,
+    "createdAt": 1735689600000
+  }
+}
