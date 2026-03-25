@@ -45,5 +45,13 @@
     "devices": [],
     "createdAt": 1700000000000,
     "expireAt": 1702592000000
-  }
+  },
+
+  "HFT-9JUD78SDB": {
+  "usesLeft": 1,
+  "totalDevices": 1,
+  "devices": [],
+  "createdAt": 1774431750000,
+  "expireAt": 1777023750000
+}
 }
